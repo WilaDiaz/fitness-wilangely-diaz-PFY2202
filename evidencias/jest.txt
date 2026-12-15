@@ -1,0 +1,16 @@
+
+> test
+> jest --runInBand --coverage
+
+----------|---------|----------|---------|---------|-------------------
+File      | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+----------|---------|----------|---------|---------|-------------------
+All files |     100 |    95.23 |     100 |     100 |                   
+ App.jsx  |     100 |    93.75 |     100 |     100 | 12-15             
+ api.js   |     100 |      100 |     100 |     100 |                   
+----------|---------|----------|---------|---------|-------------------
+Test Suites: 1 passed, 1 total
+Tests:       4 passed, 4 total
+Snapshots:   0 total
+Time:        12.354 s
+Ran all test suites.

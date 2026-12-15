@@ -1,0 +1,13 @@
+Pulso | PFY2202 | Wilangely Díaz
+Cypress 15.21.2 | electron 138.0.7204.251
+Inicio UTC: 2026-12-15T01:24:33.365Z
+Duración: 12543 ms
+
+cypress\e2e\plan.cy.js
+[passed] filtra el catálogo en escritorio
+[passed] consulta ejercicios y energía en móvil
+[passed] conserva el plan al actualizar
+[passed] completa una rutina y actualiza el avance
+[passed] quita una rutina del plan
+
+Total: 5 | Aprobadas: 5 | Fallidas: 0 | Pendientes: 0 | Omitidas: 0
